@@ -1,0 +1,44 @@
+@media (prefers-reduced-motion: no-preference) {
+  [role="button"],
+  [role="tab"],
+  a,
+  input,
+  textarea {
+    transition:
+      background-color 140ms ease,
+      border-color 140ms ease,
+      opacity 140ms ease,
+      box-shadow 140ms ease;
+  }
+  [role="heading"] {
+    animation: pinpoint-enter 180ms ease-out both;
+  }
+  @keyframes pinpoint-enter {
+    from {
+      opacity: 0;
+      transform: translateY(3px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+@media (hover: hover) {
+  [role="button"]:hover:not([aria-disabled="true"]),
+  a:hover {
+    box-shadow: inset 0 0 0 100vmax rgba(125, 109, 92, 0.08);
+  }
+}
+:is(
+  a,
+  [role="button"],
+  [role="tab"],
+  [role="radio"],
+  [role="checkbox"],
+  input,
+  textarea
+):focus-visible {
+  outline: 2px solid #a76844;
+  outline-offset: 2px;
+}

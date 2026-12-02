@@ -1,0 +1,15 @@
+Pinpoint on-device inference
+
+Transformers.js 2.17.2, Copyright Hugging Face and its contributors, Apache-2.0.
+The packaged Apache license is in v1/LICENSE.
+ONNX Runtime Web 1.14.0, Copyright Microsoft Corporation, MIT.
+Whisper Base, Copyright OpenAI, MIT.
+FLAN-T5 Small by Google, Apache-2.0.
+Quantized ONNX conversions by Xenova. Model cards are included with the weights.
+
+https://github.com/huggingface/transformers.js
+https://github.com/microsoft/onnxruntime
+https://github.com/openai/whisper
+https://huggingface.co/google/flan-t5-small
+https://huggingface.co/Xenova/whisper-base
+https://huggingface.co/Xenova/flan-t5-small

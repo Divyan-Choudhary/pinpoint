@@ -2,10 +2,12 @@
 
 # dependencies
 node_modules/
+.local-ai/
 
 # Expo
 .expo/
 dist/
+dist-server/
 web-build/
 expo-env.d.ts
 
@@ -39,3 +41,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Rebuilt from pinned model and runtime artifacts during web export.
+/public/device-ai/v1/
